@@ -1,10 +1,19 @@
 {
  "notes": [
   {
+   "v": "1.0.19",
+   "date": "28 Nov 2026",
+   "items": [
+    "Fresh pictures for Which Bracha, Milchig or Fleishig, Mitzvah Run and Pickle Boy. Which Bracha includes the latest hair and fringe fix.",
+    "Pickle Boy play fixes: HUD, baseball pitch camera, timers, and Space to swing / heave / fly. Pickle Boy is for paying members.",
+    "Each game now shows a fair age (Pickle Boy is 10+). Parent controls use those ages when choosing which games a child sees."
+   ]
+  },
+  {
    "v": "1.0.11",
    "date": "22 Oct 2026",
    "items": [
-    "Parents: add your email to Parent controls. “Forgot PIN?” then emails you a reset code (offline: a code to email us for an unlock code). The grown-up sum is gone."
+    "Parents: add your email to Parent controls. \u201cForgot PIN?\u201d then emails you a reset code (offline: a code to email us for an unlock code). The grown-up sum is gone."
    ]
   },
   {
@@ -48,16 +57,16 @@
    "v": "1.0.5",
    "date": "15 Oct 2026",
    "items": [
-    "🔒 Parents button at the top of the home screen",
+    "\ud83d\udd12 Parents button at the top of the home screen",
     "Works without the internet",
     "Forgot the parent PIN? Use your licence key",
     "New versions now arrive inside the app: tap Update"
    ]
   }
  ],
- "latest": "1.0.11",
+ "latest": "1.0.19",
  "min_app": "1.0.5",
- "manifest": "1.0.11/manifest.json",
+ "manifest": "1.0.19/manifest.json",
  "objects": "objects/",
  "download": "https://github.com/yossi93/playtime613-downloads/releases/download/v1.0.6/Playtime613-Windows.zip",
  "download_page": "https://playtime613.com/",
