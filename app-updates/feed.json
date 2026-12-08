@@ -1,6 +1,13 @@
 {
  "notes": [
   {
+   "v": "1.0.21",
+   "date": "8 Dec 2026",
+   "items": [
+    "New game: Hero Boy! A huge storm hits the town. Run, jump and swing with Nati's magic rope, and help Rusty the dog rescue everyone. Opens on Thursday 10 December. For ages 6 and up."
+   ]
+  },
+  {
    "v": "1.0.20",
    "date": "8 Dec 2026",
    "items": [
@@ -71,9 +78,9 @@
    ]
   }
  ],
- "latest": "1.0.20",
+ "latest": "1.0.21",
  "min_app": "1.0.5",
- "manifest": "1.0.20/manifest.json",
+ "manifest": "1.0.21/manifest.json",
  "objects": "objects/",
  "download": "https://github.com/yossi93/playtime613-downloads/releases/download/v1.0.6/Playtime613-Windows.zip",
  "download_page": "https://playtime613.com/",
