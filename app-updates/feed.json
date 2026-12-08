@@ -1,6 +1,13 @@
 {
  "notes": [
   {
+   "v": "1.0.20",
+   "date": "8 Dec 2026",
+   "items": [
+    "New game: Rummy Tiles! Make groups and runs with numbers or Aleph-Beis tiles, against 1, 2 or 3 computer players. For ages 8 and up."
+   ]
+  },
+  {
    "v": "1.0.19",
    "date": "28 Nov 2026",
    "items": [
@@ -13,7 +20,7 @@
    "v": "1.0.11",
    "date": "22 Oct 2026",
    "items": [
-    "Parents: add your email to Parent controls. \u201cForgot PIN?\u201d then emails you a reset code (offline: a code to email us for an unlock code). The grown-up sum is gone."
+    "Parents: add your email to Parent controls. “Forgot PIN?” then emails you a reset code (offline: a code to email us for an unlock code). The grown-up sum is gone."
    ]
   },
   {
@@ -57,16 +64,16 @@
    "v": "1.0.5",
    "date": "15 Oct 2026",
    "items": [
-    "\ud83d\udd12 Parents button at the top of the home screen",
+    "🔒 Parents button at the top of the home screen",
     "Works without the internet",
     "Forgot the parent PIN? Use your licence key",
     "New versions now arrive inside the app: tap Update"
    ]
   }
  ],
- "latest": "1.0.19",
+ "latest": "1.0.20",
  "min_app": "1.0.5",
- "manifest": "1.0.19/manifest.json",
+ "manifest": "1.0.20/manifest.json",
  "objects": "objects/",
  "download": "https://github.com/yossi93/playtime613-downloads/releases/download/v1.0.6/Playtime613-Windows.zip",
  "download_page": "https://playtime613.com/",
