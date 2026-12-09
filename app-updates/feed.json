@@ -1,6 +1,13 @@
 {
  "notes": [
   {
+   "v": "1.0.24",
+   "date": "9 Dec 2026",
+   "items": [
+    "Hero Boy: a polish to the ending picture."
+   ]
+  },
+  {
    "v": "1.0.23",
    "date": "9 Dec 2026",
    "items": [
@@ -93,9 +100,9 @@
    ]
   }
  ],
- "latest": "1.0.23",
+ "latest": "1.0.24",
  "min_app": "1.0.5",
- "manifest": "1.0.23/manifest.json",
+ "manifest": "1.0.24/manifest.json",
  "objects": "objects/",
  "download": "https://github.com/yossi93/playtime613-downloads/releases/download/v1.0.6/Playtime613-Windows.zip",
  "download_page": "https://playtime613.com/",
